@@ -1,0 +1,137 @@
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margin */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+    /* background-image: linear-gradient(rgb(18, 24, 29), rgb(64, 110, 190)); */
+    background-image: linear-gradient(rgb(18, 24, 29), rgb(80, 120, 170));
+    min-height: 100vh;
+    height: 100%;
+}
+
+.icecream-container {
+    max-width: 500px !important;
+    color: #eee;
+}
+
+.main-art {
+    max-width: 100%; 
+    width: 450px;
+    border-radius: 10px;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.social-button {
+    border-radius: 20px;
+    border: 1px solid #eee;
+    color: #eee;
+    padding: 2px 0 4px;
+    display: block;
+    margin: 1rem 0 0;
+    line-height: 1;
+    text-decoration: none;
+    width: 250px;
+}
+
+.social-button:hover {
+    background-color: rgb(30, 40, 50);
+    color: #eee;
+    fill: #eee;
+}
+
+.social-icon {
+    padding: 0;
+    margin: 0 8px 0 15px;
+    height: 45px;
+    width: 45px;
+    display: inline-block;
+    background-color: #fff;
+    color: #fff;
+}
+
+.social-label {
+    display: inline-block;
+    vertical-align: middle;
+    padding-left: 5px;
+}
+
+.footer {
+    font-size: 0.8rem;
+    color: #eee;
+}
+
+.spotify {
+    background: url('images/spotify.svg') no-repeat center / contain;
+}
+/* .social-button:hover .spotify {
+    background: #222;
+    mask: url('images/spotify.svg') no-repeat center / contain;
+    -webkit-mask: url('images/spotify.svg') no-repeat center / contain;
+} */
+
+.apple {
+    background: url('images/apple.svg') no-repeat center / contain;
+}
+/* .social-button:hover .apple {
+    background: #222;
+    mask: url('images/apple.svg') no-repeat center / contain;
+    -webkit-mask: url('images/apple.svg') no-repeat center / contain;
+} */
+
+.youtube {
+    background: url('images/youtube.svg') no-repeat center / contain;
+}
+/* .social-button:hover .youtube {
+    background: #222;
+    mask: url('images/youtube.svg') no-repeat center / contain;
+    -webkit-mask: url('images/youtube.svg') no-repeat center / contain;
+} */
+
+.amazon {
+    background: url('images/amazon.svg') no-repeat center / contain;
+}
+/* .social-button:hover .amazon {
+    background: #222;
+    mask: url('images/amazon.svg') no-repeat center / contain;
+    -webkit-mask: url('images/amazon.svg') no-repeat center / contain;
+} */
+
+.deezer {
+    background: url('images/deezer.svg') no-repeat center / contain;
+}
+/* .social-button:hover .deezer {
+    background: #222;
+    mask: url('images/deezer.svg') no-repeat center / contain;
+    -webkit-mask: url('images/deezer.svg') no-repeat center / contain;
+} */
+
+.itunes {
+    background: url('images/itunes.svg') no-repeat center / contain;
+}
+/* .social-button:hover .itunes {
+    background: #222;
+    mask: url('images/itunes.svg') no-repeat center / contain;
+    -webkit-mask: url('images/itunes.svg') no-repeat center / contain;
+} */
