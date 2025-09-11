@@ -71,8 +71,9 @@ body {
     height: 45px;
     width: 45px;
     display: inline-block;
-    background-color: #fff;
+    background-color: none;
     color: #fff;
+    filter: invert(1);
 }
 
 .social-label {
